@@ -1,0 +1,7 @@
+node_modules/
+storage/*
+!storage/.gitkeep
+!storage/.htaccess
+cronjobs/*.log
+cronjobs/*.lock
+.DS_Store
